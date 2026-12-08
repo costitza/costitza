@@ -1,19 +1,21 @@
-# Hey, I'm Raul Ababei
+# Hi, Raul Ababei here
 
-I'm a second-year Computer Science student at the University of Bucharest (FMI) based in Bucharest, Romania. I spend most of my time building full-stack AI tools, training machine learning models, tinkering with robotics, and occasionally dropping down to C++ or Linux shell scripting to understand how things work under the hood.
+I'm a second-year Computer Science student at the University of Bucharest (FMI) based in Bucharest, Romania. I spend most of my time building full-stack AI tools, training machine learning models, tinkering with robotics, and occasionally dropping down to C++ or Linux shell scripting to see how things work under the hood.
 
-[raulababei.com](https://raulababei.com) · [linkedin.com/in/raul-ababei](https://www.linkedin.com/in/raul-ababei) · [ababeiraul13@gmail.com](mailto:ababeiraul13@gmail.com) · [github.com/costitza](https://github.com/costitza)
+[![raulababei.com](https://img.shields.io/badge/raulababei.com-0f172a?style=flat-square&logo=googlechrome&logoColor=white)](https://raulababei.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/raul-ababei)
+[![Email](https://img.shields.io/badge/ababeiraul13%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ababeiraul13@gmail.com)
 
 ---
 
 ## Hackathons & Research
 
-- **L* Automata Extraction Research (Formal Languages & Automata course):** Implemented and presented an active automata learning pipeline in Python (`aalpy`, PyTorch) using Angluin's L* algorithm with membership and equivalence query oracles to extract interpretable DFAs from trained RNNs ([dfa-extraction-rnn](https://github.com/costitza/learnai/tree/main/dfa-extraction-rnn)).
-- **ITFest Adobe 2026 — 2nd Place:** Engineered [adreverse](https://github.com/costitza/adreverse), an automated 4-stage competitor ad intelligence and counter-campaign platform with multi-LLM workflows.
-- **ElevenLabs AI Tinkerers Hackathon (4h) — 4th Place:** Co-developed `.flux` ([dotflox](https://github.com/costitza/dotflox)), a multimodal engineering dashboard using voice-enabled AI agents to explore GitHub PRs, contributors, and meeting transcripts.
-- **CISPA European Cybersecurity & AI Championship (KTH Stockholm):** Spent 24 hours building blind-walk dataset inference, model inversion, misclassification analysis, and label anomaly detection solutions ([trustworthy-ai](https://github.com/costitza/learnai/tree/main/trustworthy-ai)).
-- **HackITall 2026 (The Spice Rush) — 5th Place:** Built a real-time auction bidding, economic modeling, and supply-chain strategy bot in Python and Rust ([hackitall-undefined](https://github.com/costitza/hackitall-undefined)).
-- **Nitro NLP / WAICC (2024 & 2025) — 10th Place (International):** Built Romanian NLP classification, NER (RoBERT + CRF), and RoGPT-2 ensembling pipelines ([nitronlp](https://github.com/costitza/learnai/tree/main/nitronlp)).
+- ![Research](https://img.shields.io/badge/Research-6d28d9?style=flat-square) **DFA Extraction from Neural Networks (L\* Algorithm)** — Implemented and presented an active automata learning pipeline (`aalpy`, PyTorch) using Angluin's L\* algorithm with membership and equivalence query oracles to extract interpretable DFAs from trained RNNs at my Formal Languages & Automata course ([dfa-extraction-rnn](https://github.com/costitza/learnai/tree/main/dfa-extraction-rnn)).
+- ![2nd Place](https://img.shields.io/badge/2nd%20Place-d97706?style=flat-square) **ITFest Adobe 2026** — Engineered [adreverse](https://github.com/costitza/adreverse), an automated 4-stage competitor ad intelligence and counter-campaign platform with multi-LLM workflows.
+- ![4th Place](https://img.shields.io/badge/4th%20Place-0f766e?style=flat-square) **ElevenLabs AI Tinkerers Hackathon (4h)** — Co-developed `.flux` ([dotflox](https://github.com/costitza/dotflox)), a multimodal engineering dashboard using voice-enabled AI agents to explore GitHub PRs, contributors, and meeting transcripts.
+- ![International](https://img.shields.io/badge/International-1d4ed8?style=flat-square) **CISPA European Cybersecurity & AI Championship (KTH Stockholm)** — Spent 24 hours building blind-walk dataset inference, model inversion, misclassification analysis, and label anomaly detection solutions ([trustworthy-ai](https://github.com/costitza/learnai/tree/main/trustworthy-ai)).
+- ![5th Place](https://img.shields.io/badge/5th%20Place-0f766e?style=flat-square) **HackITall 2026 (The Spice Rush)** — Built a real-time auction bidding, economic modeling, and supply-chain strategy bot in Python and Rust ([hackitall-undefined](https://github.com/costitza/hackitall-undefined)).
+- ![10th Place](https://img.shields.io/badge/10th%20Place-334155?style=flat-square) **Nitro NLP / WAICC (2024 & 2025, International)** — Built Romanian NLP classification, NER (RoBERT + CRF), and RoGPT-2 ensembling pipelines ([nitronlp](https://github.com/costitza/learnai/tree/main/nitronlp)).
 
 ---
 
@@ -141,69 +143,71 @@ Ongoing archive of university assignments and exercises spanning logic programmi
 
 **Languages**
 
-![Python](https://img.shields.io/badge/Python-18181b?style=flat-square)
-![C++](https://img.shields.io/badge/C%2B%2B-18181b?style=flat-square)
-![C](https://img.shields.io/badge/C-18181b?style=flat-square)
-![TypeScript](https://img.shields.io/badge/TypeScript-18181b?style=flat-square)
-![JavaScript](https://img.shields.io/badge/JavaScript-18181b?style=flat-square)
-![C#](https://img.shields.io/badge/C%23-18181b?style=flat-square)
-![PHP](https://img.shields.io/badge/PHP-18181b?style=flat-square)
-![SQL](https://img.shields.io/badge/SQL-18181b?style=flat-square)
-![Cypher](https://img.shields.io/badge/Cypher-18181b?style=flat-square)
-![Bash](https://img.shields.io/badge/Bash-18181b?style=flat-square)
-![Prolog](https://img.shields.io/badge/Prolog-18181b?style=flat-square)
-![Haskell](https://img.shields.io/badge/Haskell-18181b?style=flat-square)
-![Assembly](https://img.shields.io/badge/x86%20Assembly-18181b?style=flat-square)
-![R](https://img.shields.io/badge/R-18181b?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3730a3?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-3730a3?style=flat-square&logo=cplusplus&logoColor=white)
+![C](https://img.shields.io/badge/C-3730a3?style=flat-square&logo=c&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3730a3?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-3730a3?style=flat-square&logo=javascript&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-3730a3?style=flat-square)
+![PHP](https://img.shields.io/badge/PHP-3730a3?style=flat-square&logo=php&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-3730a3?style=flat-square)
+![Cypher](https://img.shields.io/badge/Cypher-3730a3?style=flat-square)
+![Bash](https://img.shields.io/badge/Bash-3730a3?style=flat-square&logo=gnubash&logoColor=white)
+![Prolog](https://img.shields.io/badge/Prolog-3730a3?style=flat-square)
+![Haskell](https://img.shields.io/badge/Haskell-3730a3?style=flat-square&logo=haskell&logoColor=white)
+![Assembly](https://img.shields.io/badge/x86%20Assembly-3730a3?style=flat-square)
+![R](https://img.shields.io/badge/R-3730a3?style=flat-square&logo=r&logoColor=white)
 
 **AI & Machine Learning**
 
-![PyTorch](https://img.shields.io/badge/PyTorch-18181b?style=flat-square)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-18181b?style=flat-square)
-![LangChain](https://img.shields.io/badge/LangChain-18181b?style=flat-square)
-![Groq](https://img.shields.io/badge/Groq-18181b?style=flat-square)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-18181b?style=flat-square)
-![Pandas](https://img.shields.io/badge/Pandas-18181b?style=flat-square)
-![GraphRAG](https://img.shields.io/badge/GraphRAG-18181b?style=flat-square)
-![AALpy](https://img.shields.io/badge/AALpy-18181b?style=flat-square)
-![YOLOv8](https://img.shields.io/badge/YOLOv8-18181b?style=flat-square)
+![PyTorch](https://img.shields.io/badge/PyTorch-6d28d9?style=flat-square&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-6d28d9?style=flat-square&logo=huggingface&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-6d28d9?style=flat-square&logo=langchain&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq-6d28d9?style=flat-square)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-6d28d9?style=flat-square&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-6d28d9?style=flat-square&logo=pandas&logoColor=white)
+![GraphRAG](https://img.shields.io/badge/GraphRAG-6d28d9?style=flat-square)
+![AALpy](https://img.shields.io/badge/AALpy-6d28d9?style=flat-square)
+![YOLOv8](https://img.shields.io/badge/YOLOv8-6d28d9?style=flat-square)
 
 **Web, Backend & Data**
 
-![Next.js](https://img.shields.io/badge/Next.js-18181b?style=flat-square)
-![React](https://img.shields.io/badge/React-18181b?style=flat-square)
-![FastAPI](https://img.shields.io/badge/FastAPI-18181b?style=flat-square)
-![Flask](https://img.shields.io/badge/Flask-18181b?style=flat-square)
-![ASP.NET](https://img.shields.io/badge/ASP.NET-18181b?style=flat-square)
-![Convex](https://img.shields.io/badge/Convex-18181b?style=flat-square)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-18181b?style=flat-square)
-![Clerk](https://img.shields.io/badge/Clerk-18181b?style=flat-square)
-![ElevenLabs](https://img.shields.io/badge/ElevenLabs-18181b?style=flat-square)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18181b?style=flat-square)
-![Supabase](https://img.shields.io/badge/Supabase-18181b?style=flat-square)
-![Neo4j](https://img.shields.io/badge/Neo4j-18181b?style=flat-square)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-18181b?style=flat-square)
+![Next.js](https://img.shields.io/badge/Next.js-0f766e?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-0f766e?style=flat-square&logo=react&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-0f766e?style=flat-square&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-0f766e?style=flat-square&logo=flask&logoColor=white)
+![ASP.NET](https://img.shields.io/badge/ASP.NET-0f766e?style=flat-square&logo=dotnet&logoColor=white)
+![Convex](https://img.shields.io/badge/Convex-0f766e?style=flat-square)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0f766e?style=flat-square&logo=tailwindcss&logoColor=white)
+![Clerk](https://img.shields.io/badge/Clerk-0f766e?style=flat-square&logo=clerk&logoColor=white)
+![ElevenLabs](https://img.shields.io/badge/ElevenLabs-0f766e?style=flat-square&logo=elevenlabs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0f766e?style=flat-square&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-0f766e?style=flat-square&logo=supabase&logoColor=white)
+![Neo4j](https://img.shields.io/badge/Neo4j-0f766e?style=flat-square&logo=neo4j&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-0f766e?style=flat-square)
 
 **Systems, Tooling & Hardware**
 
-![Linux](https://img.shields.io/badge/Linux-18181b?style=flat-square)
-![Docker](https://img.shields.io/badge/Docker-18181b?style=flat-square)
-![Git](https://img.shields.io/badge/Git-18181b?style=flat-square)
-![CMake](https://img.shields.io/badge/CMake-18181b?style=flat-square)
-![Eigen](https://img.shields.io/badge/Eigen-18181b?style=flat-square)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-18181b?style=flat-square)
-![Arduino](https://img.shields.io/badge/Arduino%20MEGA-18181b?style=flat-square)
-![Oak-D Pro](https://img.shields.io/badge/Oak--D%20Pro-18181b?style=flat-square)
+![Linux](https://img.shields.io/badge/Linux-b45309?style=flat-square&logo=linux&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-b45309?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-b45309?style=flat-square&logo=git&logoColor=white)
+![CMake](https://img.shields.io/badge/CMake-b45309?style=flat-square&logo=cmake&logoColor=white)
+![Eigen](https://img.shields.io/badge/Eigen-b45309?style=flat-square)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-b45309?style=flat-square&logo=raspberrypi&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino%20MEGA-b45309?style=flat-square&logo=arduino&logoColor=white)
+![Oak-D Pro](https://img.shields.io/badge/Oak--D%20Pro-b45309?style=flat-square)
 
 ---
 
 ## Beyond Code
 
+<details>
+<summary><b>Robotics, Honors & Certifications</b></summary>
+
+**Robotics**
 - **Kronbot — FIRST Tech Challenge Romania (2022–2024):** Led the mechanical team in Brasov—CAD modeling, rapid prototyping, live match repairs, and integrating hardware with embedded software, qualifying for the 2023 FTC National Championship.
 
-<details>
-<summary><b>Honors & Certifications</b></summary>
-
+**Honors & Certifications**
 - **InfoEducatie National Olympiad** — 3rd Place (2024)
 - **Robochallenge International** — Honorable Mention, Freestyle Showcase (2024)
 - **CS50's Introduction to Programming with Python** — HarvardX (2025)
