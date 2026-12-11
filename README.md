@@ -15,7 +15,7 @@ I'm a second-year Computer Science student at the University of Bucharest (FMI) 
 - ![4th Place](https://img.shields.io/badge/4th%20Place-0f766e?style=flat-square) **ElevenLabs AI Tinkerers Hackathon (4h)** — Co-developed `.flux` ([dotflox](https://github.com/costitza/dotflox)), a multimodal engineering dashboard using voice-enabled AI agents to explore GitHub PRs, contributors, and meeting transcripts.
 - ![International](https://img.shields.io/badge/International-1d4ed8?style=flat-square) **CISPA European Cybersecurity & AI Championship (KTH Stockholm)** — Spent 24 hours building blind-walk dataset inference, model inversion, misclassification analysis, and label anomaly detection solutions ([trustworthy-ai](https://github.com/costitza/learnai/tree/main/trustworthy-ai)).
 - ![5th Place](https://img.shields.io/badge/5th%20Place-0f766e?style=flat-square) **HackITall 2026 (The Spice Rush)** — Built a real-time auction bidding, economic modeling, and supply-chain strategy bot in Python and Rust ([hackitall-undefined](https://github.com/costitza/hackitall-undefined)).
-- ![10th Place](https://img.shields.io/badge/10th%20Place-334155?style=flat-square) **Nitro NLP / WAICC (2024 & 2025, International)** — Built Romanian NLP classification, NER (RoBERT + CRF), and RoGPT-2 ensembling pipelines ([nitronlp](https://github.com/costitza/learnai/tree/main/nitronlp)).
+- ![10th Place](https://img.shields.io/badge/10th%20Place-334155?style=flat-square) **Nitro NLP / WAICC (2026, International)** — Built Romanian NLP classification, NER (RoBERT + CRF), and RoGPT-2 ensembling pipelines ([nitronlp](https://github.com/costitza/learnai/tree/main/nitronlp)).
 
 ---
 
