@@ -144,37 +144,57 @@ Ongoing archive of university assignments and exercises spanning logic programmi
 
 ---
 
-## What I use most
+## What I work with
 
-**Machine learning**
+**AI & machine learning**
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-6d28d9?style=flat-square&logo=pytorch&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-6d28d9?style=flat-square&logo=huggingface&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-6d28d9?style=flat-square&logo=pandas&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-6d28d9?style=flat-square&logo=scikitlearn&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-6d28d9?style=flat-square&logo=langchain&logoColor=white)
+![Fine-tuning](https://img.shields.io/badge/Fine--tuning-6d28d9?style=flat-square)
+![GraphRAG](https://img.shields.io/badge/GraphRAG-6d28d9?style=flat-square)
+![YOLOv8](https://img.shields.io/badge/YOLOv8-6d28d9?style=flat-square)
 
 **Web & data**
 
 ![Next.js](https://img.shields.io/badge/Next.js-0f766e?style=flat-square&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-0f766e?style=flat-square&logo=react&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0f766e?style=flat-square&logo=tailwindcss&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0f766e?style=flat-square&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-0f766e?style=flat-square&logo=flask&logoColor=white)
+![ASP.NET](https://img.shields.io/badge/ASP.NET-0f766e?style=flat-square&logo=dotnet&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST%20APIs-0f766e?style=flat-square)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0f766e?style=flat-square&logo=postgresql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-0f766e?style=flat-square)
+![Supabase](https://img.shields.io/badge/Supabase-0f766e?style=flat-square&logo=supabase&logoColor=white)
+![Convex](https://img.shields.io/badge/Convex-0f766e?style=flat-square)
 ![Neo4j](https://img.shields.io/badge/Neo4j-0f766e?style=flat-square&logo=neo4j&logoColor=white)
 
 **Languages**
 
 ![Python](https://img.shields.io/badge/Python-3730a3?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-3730a3?style=flat-square&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-3730a3?style=flat-square&logo=cplusplus&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-3730a3?style=flat-square)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3730a3?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-3730a3?style=flat-square&logo=javascript&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-3730a3?style=flat-square)
+![PHP](https://img.shields.io/badge/PHP-3730a3?style=flat-square&logo=php&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-3730a3?style=flat-square&logo=gnubash&logoColor=white)
+![Haskell](https://img.shields.io/badge/Haskell-3730a3?style=flat-square&logo=haskell&logoColor=white)
+![Assembly](https://img.shields.io/badge/Assembly-3730a3?style=flat-square)
 
-**Tools**
+**Tools & hardware**
 
 ![Linux](https://img.shields.io/badge/Linux-b45309?style=flat-square&logo=linux&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-b45309?style=flat-square&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-b45309?style=flat-square&logo=docker&logoColor=white)
+![CMake](https://img.shields.io/badge/CMake-b45309?style=flat-square&logo=cmake&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-b45309?style=flat-square&logo=raspberrypi&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-b45309?style=flat-square&logo=arduino&logoColor=white)
+![3D printing](https://img.shields.io/badge/3D%20printing-b45309?style=flat-square)
 
 ---
 
