@@ -8,28 +8,29 @@ I'm a second-year Computer Science student at the University of Bucharest (FMI).
 
 ---
 
-## What I've been working on
+## My main interests
 
-### Web apps with AI in them
+### AI tools
+
+I like building web apps where AI takes over something that would be slow or boring to do by hand, like going through long reports or keeping up with what changed in a project. I work on the whole app, from the interface to the part that talks to the models.
 
 - [adreverse](https://github.com/costitza/adreverse) looks at your competitors' ads, explains why they work and drafts ideas for yours.
-- [rippletrace](https://github.com/costitza/rippletrace) builds a graph from news and SEC filings to show how a problem at one company can reach others.
-- [dotflox](https://github.com/costitza/dotflox) syncs your GitHub repos and calls, so you can ask about them out loud.
+- [rippletrace](https://github.com/costitza/rippletrace) reads news and company filings to show how a problem at one company can reach others.
+- [dotflox](https://github.com/costitza/dotflox) keeps up with your GitHub repos and calls, so you can just ask what's going on, out loud.
 
-### Fine-tuning Romanian language models
+### Fine-tuning & research
 
-Most of this happened around the Nitro NLP hackathons. The latest one was **WAICC 2026**, where the task was to read interviews with Romanian presidents and tell whether they actually answered the question: first with 3 labels (clear reply, ambivalent, clear non-reply), then with 9 more specific ones, like dodging or claiming ignorance.
+I enjoy training and fine-tuning models, and understanding why they behave the way they do. So far I've worked mostly with language models for Romanian, like BERT and GPT-2, using Hugging Face and PyTorch for training and pandas for preparing the data.
 
-I fine-tuned Romanian BERT models on it with Hugging Face, using pandas to add context to each answer, like who was speaking and what they had been asked before. Some labels had very few examples, so I took more from an English dataset and translated them into Romanian. In the end, my teammates and I blended the predictions from our models. The code is in [waicc2026](https://github.com/costitza/learnai/tree/main/nitronlp/waicc2026).
+- **[DFA extraction](https://github.com/costitza/learnai/tree/main/dfa-extraction-rnn):** a small research project where I trained a neural network to recognize a pattern, then extracted the rule it had learned as an automaton.
+- **[WAICC 2026](https://github.com/costitza/learnai/tree/main/nitronlp/waicc2026):** an international NLP hackathon where my team placed 10th. We fine-tuned Romanian BERT models to tell whether a president really answered an interview question.
+- **[CISPA European Championship](https://github.com/costitza/learnai/tree/main/trustworthy-ai):** a 24-hour hackathon in Stockholm about AI and cybersecurity. I learned how models can be attacked and how they can leak information about their training data, for example by checking whether certain images were used to train them.
 
-In the same folder there are some other things I tried:
+### Robotics
 
-- [predicting how long people look at a word](https://github.com/costitza/learnai/tree/main/nitronlp/2025waicc) while reading, with RoBERT and RoGPT-2 (the WAICC 2025 task)
-- [finding names, places and other entities](https://github.com/costitza/learnai/blob/main/nitronlp/learning_tasks/ronec-tokenclassification.ipynb) in Romanian text, with RoBERT and a CRF layer
+I've been interested in robotics since high school, where I designed and 3D printed parts, assembled robots and connected the hardware to the software. What I enjoy most is taking an idea from a sketch to a robot that works.
 
-### Figuring out what an RNN learned
-
-For my Formal Languages & Automata course, I trained a small RNN on a pattern, then used the L\* algorithm to turn what it learned into an automaton you can actually read ([dfa-extraction-rnn](https://github.com/costitza/learnai/tree/main/dfa-extraction-rnn)).
+- [Quest](https://github.com/costitza/Quest) is a search and rescue robot I built with a friend. It drives on four wheels, unfolds its arms to fly like a drone and uses a camera to spot people.
 
 ---
 
@@ -92,7 +93,7 @@ In the game, teams bid on shops, buy stock and set prices through an API. My bot
 <details>
 <summary><b>learnai</b> — My machine learning notebooks</summary>
 
-Where I keep everything I try: the NLP hackathons, the automata project, checking whether a model was trained on certain images (from the CISPA championship), and small CNNs, RNNs and MLPs in PyTorch.
+Where I keep everything I try: the NLP hackathons, [turning an RNN into an automaton](https://github.com/costitza/learnai/tree/main/dfa-extraction-rnn), [finding names and places in Romanian text](https://github.com/costitza/learnai/blob/main/nitronlp/learning_tasks/ronec-tokenclassification.ipynb), checking whether a model was trained on certain images (from the CISPA championship), and small CNNs, RNNs and MLPs in PyTorch.
 
 - **Stack:** Python, PyTorch, Hugging Face Transformers, pandas, scikit-learn, AALpy
 - **Repository:** [github.com/costitza/learnai](https://github.com/costitza/learnai)
